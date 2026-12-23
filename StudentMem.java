@@ -1,5 +1,3 @@
-package Project;
-
 class StudentMem extends Member{
     StudentMem(int memberId, String name, String phone){
         super(memberId, name, phone);
