@@ -1,5 +1,3 @@
-package Project;
-
 class Book implements Borrowable{
     private int id;
     private String title;
