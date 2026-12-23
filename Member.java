@@ -1,5 +1,3 @@
-package Project;
-
 class Member extends Person{
     private int memberId;
 
