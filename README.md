@@ -46,13 +46,13 @@ A console-based Library Management System built in Java using Object-Oriented Pr
 
 ## Project Structure
 Project
-├── LibrarySystem.java
-├── Book.java
-├── Person.java
-├── Member.java
-├── StudentMem.java
-├── TeacherMem.java
-└── Borrowable.java
+-> LibrarySystem.java
+-> Book.java
+-> Person.java
+-> Member.java
+-> StudentMem.java
+-> TeacherMem.java
+-> Borrowable.java
 
 ## Future Improvements
 
