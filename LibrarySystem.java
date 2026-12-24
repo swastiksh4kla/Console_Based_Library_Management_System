@@ -10,7 +10,8 @@ import java.util.InputMismatchException;
 
 public class LibrarySystem {
 
-    static void saveMembers(ArrayList<Member> members){ //For Writing Member details in a file
+    //For Adding Member details in a file
+    static void saveMembers(ArrayList<Member> members){ 
         try{
             BufferedWriter bw = new BufferedWriter(new FileWriter("member.txt"));
             for(Member m: members){
@@ -24,7 +25,8 @@ public class LibrarySystem {
         }
     }
 
-    static void loadMembers(ArrayList<Member> members){ //For Reading member details from a  file
+    //For Reading member details from a  file
+    static void loadMembers(ArrayList<Member> members){
         try{
             BufferedReader br = new BufferedReader(new FileReader("member.txt"));
             String line;
@@ -48,7 +50,8 @@ public class LibrarySystem {
         }
     }
 
-    static void saveBooks(ArrayList<Book> books){   //For Writing Book details in a file
+    //For Writing Book details in a file
+    static void saveBooks(ArrayList<Book> books){  
         try{
             BufferedWriter bw = new BufferedWriter(new FileWriter("books.txt"));
             for(Book b: books){
@@ -61,7 +64,8 @@ public class LibrarySystem {
         }
     }
 
-    static void loadBooks(ArrayList<Book> books){   //For Reading Book details from a file
+    //For Reading Book details from a file
+    static void loadBooks(ArrayList<Book> books){
         try{
             BufferedReader br = new BufferedReader(new FileReader("books.txt"));
             String line;
@@ -148,7 +152,7 @@ public class LibrarySystem {
                     System.out.println("Enter Phone number: ");
                     String phone = sc.nextLine();
                     System.out.println("1. Student      2. Teacher");   
-                    System.out.println("Enter Member Type: ");  //Member type means Student or Teacher
+                    System.out.println("Enter Member Type(1 or 2): ");  //Member type means Student or Teacher
                     int type = sc.nextInt();
                     if(type==1){
                         members.add(new StudentMem(memberId, name, phone));
